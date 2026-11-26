@@ -1,4 +1,4 @@
-# stockmarketscan-com
+# StockMarketScan
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,128 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-stockmarketscan-com is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://stockmarketscan.com/
+StockMarketScan provides professional stock screening tools, offering curated daily screeners covering technical analysis, momentum, fundamentals, dividends, unusual options activity, and options flow. The platform delivers real‑time market data refreshed every five minutes, with free and paid tiers for investors seeking better stock ideas faster.
+
+**Areas:** Finance · Stock Screening · Data · Analytics · Investment
+
+## StockMarketScan on APIs.io
+
+Everything profiled for StockMarketScan is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/stockmarketscan-com/](https://apis.io/providers/stockmarketscan-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (8)
+
+- [StockMarketScan Health API](https://apis.io/apis/stockmarketscan-com/stockmarketscan-com-health-api/) — Liveness and database probes. Public, no auth.
+- [StockMarketScan Market Breadth API](https://apis.io/apis/stockmarketscan-com/stockmarketscan-com-market-breadth-api/) — NYSE and NASDAQ advance/decline and new-highs/new-lows data.
+- [StockMarketScan Options Flow API](https://apis.io/apis/stockmarketscan-com/stockmarketscan-com-options-flow-api/) — Daily aggregated options flow per symbol, per-symbol timelines, ranked daily flow records with subsequent price data, daily market-wide call/put statistics,…
+- [StockMarketScan Patterns API](https://apis.io/apis/stockmarketscan-com/stockmarketscan-com-patterns-api/) — Chart pattern detection per symbol or across screener cohorts.
+- [StockMarketScan Screeners API](https://apis.io/apis/stockmarketscan-com/stockmarketscan-com-screeners-api/) — 24 curated screeners with full table data, column metadata, and tier requirements.
+- [StockMarketScan Search API](https://apis.io/apis/stockmarketscan-com/stockmarketscan-com-search-api/) — Symbol and company-name search plus reverse screener lookup. Public with a per-IP limit; an API key lifts it.
+- [StockMarketScan Stock Data API](https://apis.io/apis/stockmarketscan-com/stockmarketscan-com-stock-data-api/) — Stock metadata and OHLCV candles for any supported symbol.
+- [StockMarketScan Trends API](https://apis.io/apis/stockmarketscan-com/stockmarketscan-com-trends-api/) — AI-detected trending topics and cross-category connections. Pro tier.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [StockMarketScan Agentic Access](https://apis.io/agentic-access/stockmarketscan-com/stockmarketscan-com-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [MarketMomentumRow](https://apis.io/schemas/stockmarketscan-com/stockmarketscan-com-market-momentum-row/)
+- [OptionsFlowDay](https://apis.io/schemas/stockmarketscan-com/stockmarketscan-com-options-flow-day/)
+- [OptionsFlowRecord](https://apis.io/schemas/stockmarketscan-com/stockmarketscan-com-options-flow-record/)
+- [ScreenerRow](https://apis.io/schemas/stockmarketscan-com/stockmarketscan-com-screener-row/)
+- [SentimentDay](https://apis.io/schemas/stockmarketscan-com/stockmarketscan-com-sentiment-day/)
+- [UnusualContract](https://apis.io/schemas/stockmarketscan-com/stockmarketscan-com-unusual-contract/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Stockmarketscan Com Context](https://apis.io/jsonld/stockmarketscan-com/stockmarketscan-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [StockMarketScan API Rules](https://apis.io/rules/stockmarketscan-com/stockmarketscan-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [StockMarketScan Authentication](https://apis.io/security/stockmarketscan-com/stockmarketscan-com-authentication/)
+- [StockMarketScan Domain Security](https://apis.io/security/stockmarketscan-com/stockmarketscan-com-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://stockmarketscan.com/)
+- [Documentation](https://stockmarketscan.com/docs)
+- [Changelog](https://stockmarketscan.com/docs/changelog)
+- [Blog](https://stockmarketscan.com/blog)
+- [Terms of service](https://stockmarketscan.com/terms)
+- [Privacy policy](https://stockmarketscan.com/privacy)
+
+## API Evangelist rating
+
+**Kin Score 44.1** — developing · rubric 0.28.0 · scored 2026-11-26
+
+| Facet | Score |
+|---|---|
+| Discoverability | 62.5 |
+| Contract quality | 66.0 |
+| Contract governance | 79.1 |
+| Operational transparency | 14.3 |
+| Developer ergonomics | 30.2 |
+| Access clarity | 17.0 |
+
+**Agent readiness 54.3** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/stockmarketscan-com/](https://apis.io/providers/stockmarketscan-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for StockMarketScan: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/stockmarketscan-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
